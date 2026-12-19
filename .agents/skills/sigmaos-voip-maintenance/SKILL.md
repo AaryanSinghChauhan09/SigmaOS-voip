@@ -1,6 +1,6 @@
 ---
 name: sigmaos-voip-maintenance
-description: Maintain SigmaOS-voip (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-voip (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-voip Maintenance & Parity Skill
