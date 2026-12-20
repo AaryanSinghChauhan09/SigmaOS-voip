@@ -1,6 +1,6 @@
 # SigmaOS-voip
 
-No GitHub description is set; component scope remains unclassified.
+VoIP signaling (SIP) message handling.
 
 - **Category:** Networking
 - **Engine:** voip_stack
