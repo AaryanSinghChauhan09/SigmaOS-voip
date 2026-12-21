@@ -1,10 +1,10 @@
 # SigmaOS-voip
 
-No GitHub description is set; component scope remains unclassified
+Parses SIP request and status messages (RFC 3261 subset): start line, Via/From/To/CSeq/Call-ID/Contact/Max-Forwards headers, Content-Length body split, and compact-header forms. Std-only
 
 ## Overview
 
-`SigmaOS-voip` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-voip` — Parses SIP request and status messages (RFC 3261 subset): start line, Via/From/To/CSeq/Call-ID/Contact/Max-Forwards headers, Content-Length body split, and compact-header forms. Std-only. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
