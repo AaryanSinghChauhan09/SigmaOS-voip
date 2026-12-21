@@ -7,7 +7,7 @@ description = "Parses SIP request and status messages (RFC 3261 subset): start l
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-voip"]
 depends_on = []
 
 [maturity]
