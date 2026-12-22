@@ -3,7 +3,7 @@ name = "SigmaOS-voip"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS voip component"
+description = "Parses SIP request and status messages (RFC 3261 subset): start line, Via/From/To/CSeq/Call-ID/Contact/Max-Forwards headers, Content-Length body split, and compact-header forms. Std-only"
 
 [lib]
 name = "voip"
