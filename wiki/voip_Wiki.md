@@ -4,7 +4,7 @@ Parses SIP request and status messages (RFC 3261 subset): start line, Via/From/T
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-voip`
 - **Maturity:** Implemented
 - **Language:** rust
 
